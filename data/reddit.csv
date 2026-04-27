@@ -1,0 +1,6 @@
+date,subreddit,post,captions,upvotes,comments
+27/04/2026,python,https://reddit.com/1,How to scrape reddit with selenium,125,8
+26/04/2026,learnpython,https://reddit.com/2,PRAW vs Selenium for beginners,89,12
+25/04/2026,datascience,https://reddit.com/3,Best way to clean NLP datasets,210,34
+24/04/2026,python,https://reddit.com/4,Async requests are faster than Selenium,156,19
+23/04/2026,MachineLearning,https://reddit.com/5,Using Reddit data for sentiment model,301,45
